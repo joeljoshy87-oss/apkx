@@ -1,0 +1,6 @@
+{
+  "name": "DualLink",
+  "description": "Low-latency multichannel RTMP dual-camera streamer for phone and USB webcams with instant Termux integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

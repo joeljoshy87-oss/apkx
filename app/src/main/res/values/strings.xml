@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">DualLink</string>
+    <string name="app_tagline">DUAL-CHANNEL RTMP ENGINE</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_termux">Termux Link</string>
+    <string name="nav_config">Pipeline</string>
+    <string name="channel_phone_title">CH-1 · PHONE CAM</string>
+    <string name="channel_usb_title">CH-2 · USB WEBCAM</string>
+    <string name="action_go_live">GO LIVE · DUAL RTMP</string>
+    <string name="action_stop_live">STOP BROADCAST</string>
+    <string name="action_share_link">Share Link</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_grant_camera">Grant Camera Access</string>
+    <string name="action_scan_usb">Scan USB-C Bus</string>
+    <string name="action_request_usb">Authorize USB Cam</string>
+    <string name="status_live">ON AIR</string>
+    <string name="status_standby">STANDBY</string>
+    <string name="status_connecting">SYNCING</string>
+    <string name="status_no_usb">PLUG IN USB-C UVC WEBCAM</string>
+    <string name="notification_channel_name">DualLink Live Broadcast</string>
+    <string name="notification_channel_desc">Keeps dual-camera hardware RTMP encoders running reliably</string>
+    <string name="notification_title">DualLink RTMP Live</string>
+    <string name="notification_text">Streaming multichannel H.264 feeds for Termux &amp; LAN clients</string>
+</resources>

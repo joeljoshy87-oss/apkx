@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- USB Video Class (UVC) devices -->
+    <usb-device class="14" />
+    <!-- USB Miscellaneous with Interface Association Descriptor (standard UVC webcams) -->
+    <usb-device class="239" subclass="2" />
+</resources>
